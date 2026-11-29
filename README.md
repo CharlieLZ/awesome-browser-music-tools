@@ -28,6 +28,10 @@ A curated, vendor-neutral list of zero-install browser music makers, Web Audio s
 | [Strudel REPL](https://strudel.cc/) | Live-coding music patterns in JavaScript | None | ~50 MB | Browser live audio |
 
 ## 2. Virtual Instruments, Drum Machines & Soundboards (Pure Web Audio)
+- [Online Piano Keyboard & Easy Letter Songs](https://sprunki.com/online-piano-keyboard) — Computer-keyboard piano trainer (`A–L`, `W–P`) with 5 playable letter-note songs and chord lookup.
+- [Chord Finder (96 Chords + Guitar Tabs)](https://sprunki.com/chord-finder) — Interactive 12-root × 8-quality Web Audio chord & arpeggio lookup with piano notes, MIDI numbers, and guitar fretboard tabs.
+- [BPM Counter & Video Beat-Cut Sync](https://sprunki.com/bpm-counter) — Instant tap-tempo BPM counter with 24/30/60fps video cut frame sync table for CapCut and Premiere.
+- [Drum Pad Online (12-Pad Launchpad)](https://sprunki.com/drum-pad-online) — Zero-latency browser finger-drumming launchpad (`1–9, Q, W, E`) with 5 progressive keyboard drills.
 - [Online Drum Machine (12-Pad & 6-Track)](https://sprunki.com/online-drum-machine) — Free browser drum machine with keyboard finger drumming (`1–9, Q, W, E`) and 5 genre drum blueprints.
 - [Beat Maker Online (No Login)](https://sprunki.com/beat-maker-online) — Zero-signup browser beat studio combining 6-track grooves, 4-bar chord synthesis, and shareable `/mix` links.
 - [Online Synthesizer (4 Voices)](https://sprunki.com/online-synthesizer) — Polyphonic 2-octave Web Audio synth (Warm Piano, Electric Keys, 8-Bit Chiptune, Dream Pad) with sustain and chord builder.
@@ -57,7 +61,22 @@ A curated, vendor-neutral list of zero-install browser music makers, Web Audio s
 - [Hookpad by Hooktheory](https://www.hooktheory.com/hookpad) — Chord progression & melody sketching tool.
 - [Musicca Metronome & Piano](https://www.musicca.com/) — Free browser music theory exercises and virtual keyboard.
 
-## 5. Open-Source Web Audio Libraries for Builders
+
+## 5. Multilingual Zero-Login Web Audio Tools Matrix (7 Languages)
+
+Native localized Web Audio instruments and drum machines with zero downloads or student sign-ups:
+
+| Language | Virtual Piano | 808 Drum Machine | Online Drum Machine | Online Metronome | Beat Maker Online | Online Synthesizer | Music Loop Maker |
+|---|---|---|---|---|---|---|---|
+| **Japanese (日本語)** | [バーチャルピアノ](https://sprunki.com/ja/virtual-piano) | [808ドラム](https://sprunki.com/ja/808-drum-machine) | [ドラムマシン](https://sprunki.com/ja/online-drum-machine) | [メトロノーム](https://sprunki.com/ja/online-metronome) | [ビートメーカー](https://sprunki.com/ja/beat-maker-online) | [シンセサイザー](https://sprunki.com/ja/online-synthesizer) | [ループメーカー](https://sprunki.com/ja/music-loop-maker) |
+| **Korean (한국어)** | [가상 피아노](https://sprunki.com/ko/virtual-piano) | [808 드럼](https://sprunki.com/ko/808-drum-machine) | [드럼 머신](https://sprunki.com/ko/online-drum-machine) | [메트로놈](https://sprunki.com/ko/online-metronome) | [비트 메이커](https://sprunki.com/ko/beat-maker-online) | [신디사이저](https://sprunki.com/ko/online-synthesizer) | [루프 메이커](https://sprunki.com/ko/music-loop-maker) |
+| **Spanish (Español)** | [Piano Virtual](https://sprunki.com/es/virtual-piano) | [Caja 808](https://sprunki.com/es/808-drum-machine) | [Batería Online](https://sprunki.com/es/online-drum-machine) | [Metrónomo](https://sprunki.com/es/online-metronome) | [Beat Maker](https://sprunki.com/es/beat-maker-online) | [Sintetizador](https://sprunki.com/es/online-synthesizer) | [Loops Musicales](https://sprunki.com/es/music-loop-maker) |
+| **Portuguese (Português)** | [Piano Virtual](https://sprunki.com/pt/virtual-piano) | [Bateria 808](https://sprunki.com/pt/808-drum-machine) | [Bateria Online](https://sprunki.com/pt/online-drum-machine) | [Metrônomo](https://sprunki.com/pt/online-metronome) | [Criador de Beats](https://sprunki.com/pt/beat-maker-online) | [Sintetizador](https://sprunki.com/pt/online-synthesizer) | [Loops Musicais](https://sprunki.com/pt/music-loop-maker) |
+| **Russian (Русский)** | [Пианино](https://sprunki.com/ru/virtual-piano) | [808 Драм](https://sprunki.com/ru/808-drum-machine) | [Драм-Машина](https://sprunki.com/ru/online-drum-machine) | [Метроном](https://sprunki.com/ru/online-metronome) | [Битмейкер](https://sprunki.com/ru/beat-maker-online) | [Синтезатор](https://sprunki.com/ru/online-synthesizer) | [Конструктор Лупов](https://sprunki.com/ru/music-loop-maker) |
+| **German (Deutsch)** | [Virtuelles Klavier](https://sprunki.com/de/virtual-piano) | [808 Drum Machine](https://sprunki.com/de/808-drum-machine) | [Drum-Machine](https://sprunki.com/de/online-drum-machine) | [Metronom](https://sprunki.com/de/online-metronome) | [Beat Maker](https://sprunki.com/de/beat-maker-online) | [Synthesizer](https://sprunki.com/de/online-synthesizer) | [Loop Maker](https://sprunki.com/de/music-loop-maker) |
+| **French (Français)** | [Piano Virtuel](https://sprunki.com/fr/virtual-piano) | [Boîte 808](https://sprunki.com/fr/808-drum-machine) | [Boîte à Rythmes](https://sprunki.com/fr/online-drum-machine) | [Métronome](https://sprunki.com/fr/online-metronome) | [Beat Maker](https://sprunki.com/fr/beat-maker-online) | [Synthétiseur](https://sprunki.com/fr/online-synthesizer) | [Créateur de Loops](https://sprunki.com/fr/music-loop-maker) |
+
+## 6. Open-Source Web Audio Libraries for Builders
 - [Tone.js](https://tonejs.github.io/) — Web Audio framework for interactive browser music synthesis and scheduling.
 - [WebAudioFont](https://surikov.github.io/webaudiofont/) — Browser MIDI instrument sample playback without plugins.
 - [Elem Audio](https://www.elementary.audio/) — Functional audio DSP in JavaScript/WASM.
