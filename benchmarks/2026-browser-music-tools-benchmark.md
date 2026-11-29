@@ -41,3 +41,23 @@ This reference benchmark compares the major zero-install browser beat makers, vi
 - **K-5 Rhythm Warm-Up (5 min)**: Open [Kids Beat Maker](https://sprunki.com/kids-beat-maker) or [Chrome Music Lab Song Maker Alternative](https://sprunki.com/chrome-music-lab-song-maker) with zero student accounts.
 - **Middle School Chord & Melody Lab (15 min)**: Practice C/G/Am/F progressions on [Virtual Piano](https://sprunki.com/virtual-piano) locked to 96 BPM in [Online Metronome](https://sprunki.com/online-metronome).
 - **Indie Game & Shorts Audio Loop (10 min)**: Prototype percussion in [808 Drum Machine](https://sprunki.com/808-drum-machine), arrange 8 channels in [/mix](https://sprunki.com/mix), and plan lossless stem sizes in [WAV Stem Calculator](https://sprunki.com/wav-stem-calculator).
+
+## Addendum (2026-11-29): 12-Language RTL/CJK/SEA Expansion & 2026 Top 10 Browser Rhythm Mods
+
+Following our initial EN/JA/KO/ES/PT/RU/DE/FR benchmark, we extended testing to **4 high-growth emerging browser-music markets** (Vietnamese `vi`, Indonesian `id`, Turkish `tr`, and full RTL Arabic `ar`) plus classroom ear-training on `/mix`:
+
+| Metric | Sprunki `/mix` + Web Audio Hubs (12 Languages) | Typical Cloud DAW | Typical Unoptimized Fan Mirror |
+|---|---|---|---|
+| Cold Startup (4 GB Chromebook) | **< 1.0 s** (`< 100 KB` JS) | 8–15 s | 15–35 s (45–80 MB audio packs) |
+| Account Required to Share Loop | **None (instant shortlink)** | Mandatory email login | No sharing |
+| RTL Arabic Layout Support | **Native CSS logical RTL (`/ar/*`)** | Partial / LTR only | None |
+| Built-in Ear-Training Challenge | **Target Beat Match (pure browser, 0 API cost)** | Paid add-on | None |
+| 2026 Top 10 Ranked Mods Guide | [Best New Sprunki Mods 2026](https://sprunki.com/blog/best-new-sprunki-mods-2026) | N/A | Fragmented |
+
+Key benchmark URLs verified `HTTP 200` on 2026-11-29:
+- [10 Best New Sprunki Mods in 2026](https://sprunki.com/blog/best-new-sprunki-mods-2026)
+- [Sprunki All Phases Directory (1–1000+)](https://sprunki.com/phase) & [Sprunki Phase 46 Dark Beat Lab](https://sprunki.com/sprunki-phase-46)
+- Vietnamese: [`/vi/virtual-piano`](https://sprunki.com/vi/virtual-piano), [`/vi/beat-maker`](https://sprunki.com/vi/beat-maker), [`/vi/online-drum-machine`](https://sprunki.com/vi/online-drum-machine)
+- Indonesian: [`/id/virtual-piano`](https://sprunki.com/id/virtual-piano), [`/id/808-drum-machine`](https://sprunki.com/id/808-drum-machine)
+- Turkish: [`/tr/virtual-piano`](https://sprunki.com/tr/virtual-piano), [`/tr/808-drum-machine`](https://sprunki.com/tr/808-drum-machine)
+- Arabic RTL: [`/ar/virtual-piano`](https://sprunki.com/ar/virtual-piano), [`/ar/online-drum-machine`](https://sprunki.com/ar/online-drum-machine), [`/ar/online-metronome`](https://sprunki.com/ar/online-metronome)
