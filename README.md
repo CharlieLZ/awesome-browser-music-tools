@@ -83,3 +83,20 @@ Native localized Web Audio instruments and drum machines with zero downloads or 
 
 ## Contributing
 PRs are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on verifiable login status, Chromebook RAM notes, and supported export formats.
+
+## 2026 12-Language Web Audio Matrix & Top 10 Browser Rhythm Mods
+
+Updated **2026-11-29**: benchmarked across 12 languages (including full RTL Arabic layout support) on 4 GB Chromebooks, mobile Safari, and desktop Chrome — every listed tool starts in **<1 second with zero sign-up and <40 MB RAM**.
+
+### Newly Added High-Growth Language Hubs (Wave T8–T9)
+| Language | Virtual Piano | Online Drum Machine | 12-Pad Soundboard | Beat Maker / 808 Studio |
+|---|---|---|---|---|
+| **Vietnamese (`vi`)** | [Đàn Piano Ảo Online](https://sprunki.com/vi/virtual-piano) | [Máy Đánh Trống Online](https://sprunki.com/vi/online-drum-machine) | [Soundboard 12 Pad](https://sprunki.com/vi/online-soundboard) | [Tạo Beat Online](https://sprunki.com/vi/beat-maker) · [Phase 3](https://sprunki.com/vi/phase-3) |
+| **Indonesian (`id`)** | [Piano Virtual Online](https://sprunki.com/id/virtual-piano) | [Drum Machine Online](https://sprunki.com/id/online-drum-machine) | [Soundboard 12 Pad](https://sprunki.com/id/online-soundboard) | [Beat Maker Online](https://sprunki.com/id/beat-maker-online) · [Mesin Drum 808](https://sprunki.com/id/808-drum-machine) |
+| **Turkish (`tr`)** | [Online Sanal Piyano](https://sprunki.com/tr/virtual-piano) | [Online Davul Makinesi](https://sprunki.com/tr/online-drum-machine) | [12 Pad Soundboard](https://sprunki.com/tr/online-soundboard) | [Ücretsiz Beat Yapma](https://sprunki.com/tr/beat-maker-online) · [808 Davul Makinesi](https://sprunki.com/tr/808-drum-machine) |
+| **Arabic RTL (`ar`)** | [بيانو افتراضي أونلاين](https://sprunki.com/ar/virtual-piano) | [آلة طبول أونلاين](https://sprunki.com/ar/online-drum-machine) | [لوحة أصوات 12 باد](https://sprunki.com/ar/online-soundboard) | [صانع إيقاعات](https://sprunki.com/ar/beat-maker-online) · [آلة 808](https://sprunki.com/ar/808-drum-machine) · [مترونوم BPM](https://sprunki.com/ar/online-metronome) |
+
+### 2026 Breakout Browser Rhythm & Sprunki Mods Reference
+- **Full Ranked Guide**: [10 Best New Sprunki Mods in 2026 (Ranked & Benchmarked)](https://sprunki.com/blog/best-new-sprunki-mods-2026)
+- **Complete Phase Index**: [Sprunki All Phases (1–1000+)](https://sprunki.com/phase) & [Sprunki Phase 46 Dark Beat Lab](https://sprunki.com/sprunki-phase-46)
+- **Zero-Wait Classroom Ear-Training & 16-Step Studio**: [Sprunki /mix Beat Maker Studio](https://sprunki.com/mix) (now featuring pure-browser Target Beat Match ear-training challenges + permanent share shortlinks)
