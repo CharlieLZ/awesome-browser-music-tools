@@ -10,6 +10,8 @@ A curated, vendor-neutral list of zero-install browser music makers, Web Audio s
 
 ---
 
+- Companion 2026 DEV.to Benchmark: [Benchmarking Zero-Login Web Audio Music Tools on 4 GB School Chromebooks (2026)](https://dev.to/charlielz/benchmarking-zero-login-web-audio-music-tools-on-4-gb-school-chromebooks-2026-9kd)
+
 ## 1. Classroom-Friendly Beat Makers & Song Grids (No Student Login)
 
 | Tool | Best For | Student Login | 4 GB Chromebook RAM | Audio / Stem Export |
@@ -26,6 +28,10 @@ A curated, vendor-neutral list of zero-install browser music makers, Web Audio s
 | [Strudel REPL](https://strudel.cc/) | Live-coding music patterns in JavaScript | None | ~50 MB | Browser live audio |
 
 ## 2. Virtual Instruments, Drum Machines & Soundboards (Pure Web Audio)
+- [Online Drum Machine (12-Pad & 6-Track)](https://sprunki.com/online-drum-machine) — Free browser drum machine with keyboard finger drumming (`1–9, Q, W, E`) and 5 genre drum blueprints.
+- [Beat Maker Online (No Login)](https://sprunki.com/beat-maker-online) — Zero-signup browser beat studio combining 6-track grooves, 4-bar chord synthesis, and shareable `/mix` links.
+- [Online Synthesizer (4 Voices)](https://sprunki.com/online-synthesizer) — Polyphonic 2-octave Web Audio synth (Warm Piano, Electric Keys, 8-Bit Chiptune, Dream Pad) with sustain and chord builder.
+- [Music Loop Maker](https://sprunki.com/music-loop-maker) — Seamless 4-bar & 8-bar audio loop builder with Tap Tempo BPM timing and millisecond delay math.
 - [2-Octave Browser Virtual Piano](https://sprunki.com/virtual-piano) — Zero-download 23-key Web Audio keyboard (`A–L`, `W–P`) with 4 synth voices (Warm Piano, Electric Keys, 8-Bit Chiptune, Dream Pad), Sustain pedal, and octave shift.
 - [808 Drum Machine Online](https://sprunki.com/808-drum-machine) — Pure Web Audio sub-bass 808 kick, snappy clap, hi-hat rolls, and 4-track pattern pad switcher.
 - [Online Metronome (40–240 BPM)](https://sprunki.com/online-metronome) — Precision Web Audio click track with Tap Tempo, visual beat pulse, and millisecond delay table.
