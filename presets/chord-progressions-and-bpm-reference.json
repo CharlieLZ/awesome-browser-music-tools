@@ -1,0 +1,172 @@
+{
+  "updated": "2026-11-29",
+  "delay_formula": "quarter_note_ms = 60000 / bpm; eighth_ms = quarter_note_ms / 2; dotted_eighth_ms = quarter_note_ms * 0.75",
+  "genre_bpm_ranges": [
+    {
+      "genre": "Lo-Fi Hip-Hop",
+      "bpm_min": 70,
+      "bpm_max": 90,
+      "typical_quarter_ms": 750
+    },
+    {
+      "genre": "Boom Bap / Classic Hip-Hop",
+      "bpm_min": 85,
+      "bpm_max": 100,
+      "typical_quarter_ms": 667
+    },
+    {
+      "genre": "Pop / Indie Pop",
+      "bpm_min": 105,
+      "bpm_max": 124,
+      "typical_quarter_ms": 500
+    },
+    {
+      "genre": "House / EDM",
+      "bpm_min": 120,
+      "bpm_max": 130,
+      "typical_quarter_ms": 480
+    },
+    {
+      "genre": "Trap (half-time feel)",
+      "bpm_min": 130,
+      "bpm_max": 150,
+      "typical_quarter_ms": 429
+    },
+    {
+      "genre": "Drum & Bass",
+      "bpm_min": 165,
+      "bpm_max": 178,
+      "typical_quarter_ms": 345
+    }
+  ],
+  "classic_4bar_progressions": [
+    {
+      "name": "Axis Pop",
+      "numerals": [
+        "I",
+        "V",
+        "vi",
+        "IV"
+      ],
+      "example_c_major": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "mood": "Anthemic / uplifting"
+    },
+    {
+      "name": "50s Doo-Wop",
+      "numerals": [
+        "I",
+        "vi",
+        "IV",
+        "V"
+      ],
+      "example_c_major": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ],
+      "mood": "Nostalgic / warm"
+    },
+    {
+      "name": "Lo-Fi Chill Jazz",
+      "numerals": [
+        "ii7",
+        "V7",
+        "Imaj7",
+        "vi7"
+      ],
+      "example_c_major": [
+        "Dm7",
+        "G7",
+        "Cmaj7",
+        "Am7"
+      ],
+      "mood": "Relaxed / study beats"
+    },
+    {
+      "name": "Epic Trailer Minor",
+      "numerals": [
+        "i",
+        "VI",
+        "III",
+        "VII"
+      ],
+      "example_a_minor": [
+        "Am",
+        "F",
+        "C",
+        "G"
+      ],
+      "mood": "Dramatic / heroic"
+    },
+    {
+      "name": "Andalusian Cadence",
+      "numerals": [
+        "i",
+        "VII",
+        "VI",
+        "V"
+      ],
+      "example_a_minor": [
+        "Am",
+        "G",
+        "F",
+        "E"
+      ],
+      "mood": "Tense / flamenco / game boss"
+    },
+    {
+      "name": "Royal Road (J-Pop / Anime)",
+      "numerals": [
+        "IVmaj7",
+        "V7",
+        "iii7",
+        "vi7"
+      ],
+      "example_c_major": [
+        "Fmaj7",
+        "G7",
+        "Em7",
+        "Am7"
+      ],
+      "mood": "Bittersweet / soaring"
+    },
+    {
+      "name": "Dark Trap Loop",
+      "numerals": [
+        "i",
+        "VI",
+        "i",
+        "v"
+      ],
+      "example_a_minor": [
+        "Am",
+        "F",
+        "Am",
+        "Em"
+      ],
+      "mood": "Moody / minimal"
+    },
+    {
+      "name": "Neo-Soul Cycle",
+      "numerals": [
+        "IVmaj7",
+        "iii7",
+        "ii7",
+        "Imaj7"
+      ],
+      "example_c_major": [
+        "Fmaj7",
+        "Em7",
+        "Dm7",
+        "Cmaj7"
+      ],
+      "mood": "Smooth / descending"
+    }
+  ]
+}

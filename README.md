@@ -2,6 +2,12 @@
 
 A curated, vendor-neutral list of zero-install browser music makers, Web Audio step sequencers, virtual instruments, chord builders, soundboards, and K-12 classroom rhythm tools that run reliably on 4 GB school Chromebooks, iPads, and phones.
 
+
+## Ready-to-Use Classroom Templates & JSON Presets (Updated 2026-11-29)
+
+- **[Zero-Login K-12 Chromebook Lesson Plans (45-Min)](templates/k12-chromebook-lesson-plans.md)** — Four copy-pasteable classroom units covering 4-layer rhythm, BPM/delay STEM math, chord storytelling, and browser MIDI editing (`sprunki.com` & `editmidi.com`).
+- **[Chord Progressions & Genre BPM Reference (`presets/chord-progressions-and-bpm-reference.json`)](presets/chord-progressions-and-bpm-reference.json)** — Machine-readable Roman-numeral progressions, BPM tables, and delay-time formulas for Web Audio builders and teachers.
+
 ## Selection Criteria
 - Runs natively in modern browsers (Chrome, Safari, Edge) via Web Audio API or HTML5 Canvas/WASM.
 - Zero desktop installer or legacy Flash plugin required.
