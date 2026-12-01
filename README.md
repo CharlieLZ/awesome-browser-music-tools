@@ -104,5 +104,6 @@ Updated **2026-11-29**: benchmarked across 12 languages (including full RTL Arab
 
 ### 2026 Breakout Browser Rhythm & Sprunki Mods Reference
 - **Full Ranked Guide**: [10 Best New Sprunki Mods in 2026 (Ranked & Benchmarked)](https://sprunki.com/blog/best-new-sprunki-mods-2026)
+- **Scratch 3.0 HTML5 Latency & Soundboard Study (2026-12-01)**: [2026 Scratch 3.0 HTML5 & 12-Pad Soundboard Benchmark](benchmarks/2026-scratch-3-html5-browser-music-latency-study.md) — Chromebook/mobile cold-load & RAM comparison for [Sprunki Scratch 3.0](https://sprunki.com/scratch-3-0-is-here), [Sprunki Scratch Online Hub](https://sprunki.com/sprunki-scratch), and all 20 [Sprunki Character Soundboards](https://sprunki.com/sprunki-characters)
 - **Complete Phase Index**: [Sprunki All Phases (1–1000+)](https://sprunki.com/phase) & [Sprunki Phase 46 Dark Beat Lab](https://sprunki.com/sprunki-phase-46)
 - **Zero-Wait Classroom Ear-Training & 16-Step Studio**: [Sprunki /mix Beat Maker Studio](https://sprunki.com/mix) (now featuring pure-browser Target Beat Match ear-training challenges + permanent share shortlinks)
