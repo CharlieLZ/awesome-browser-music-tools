@@ -113,3 +113,8 @@ Updated **2026-11-29**: benchmarked across 12 languages (including full RTL Arab
 - [`presets/2026-12-midi-transposition-and-classroom-rubric.md`](presets/2026-12-midi-transposition-and-classroom-rubric.md) — Concert-pitch semitone transposition cheat sheet and zero-install Chromebook classroom rubric.
 - [EditMIDI Online Browser MIDI Transposer](https://editmidi.com/) — Transpose, trim, and inspect MIDI files directly in browser.
 - [Sprunki Character Quiz & Rhythm Sandbox](https://sprunki.com/sprunki-character-quiz) — Instant zero-login music & character activity for browsers.
+
+## 2026-12-14 Week-50 Pure-Python MIDI File Inspector
+
+- [`tools/midi_track_inspector.py`](tools/midi_track_inspector.py) — Zero-dependency Python Standard MIDI File (`.mid`) MThd/MTrk header, PPQ division, and tempo (BPM) inspector for educators and browser DAW workflows.
+- [EditMIDI Online Browser MIDI Editor](https://editmidi.com/) · [Sprunki Browser Rhythm Sandbox](https://sprunki.com/sprunki-character-quiz)
